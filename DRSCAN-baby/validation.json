@@ -1,0 +1,64 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "matplotlib": "3.10.8",
+  "results": {
+    "mass_100.npz": {
+      "fresh_rates_identical": true,
+      "fresh_grid_identical": true,
+      "fresh_values_identical": true,
+      "fresh_max_relative_DeltaNeff": 0.0,
+      "cached_values_identical": true
+    },
+    "mass_30.npz": {
+      "fresh_rates_identical": true,
+      "fresh_grid_identical": true,
+      "fresh_values_identical": true,
+      "fresh_max_relative_DeltaNeff": 0.0,
+      "cached_values_identical": true
+    },
+    "mass_40.npz": {
+      "fresh_rates_identical": true,
+      "fresh_grid_identical": true,
+      "fresh_values_identical": true,
+      "fresh_max_relative_DeltaNeff": 0.0,
+      "cached_values_identical": true
+    },
+    "mass_50.npz": {
+      "fresh_rates_identical": true,
+      "fresh_grid_identical": true,
+      "fresh_values_identical": true,
+      "fresh_max_relative_DeltaNeff": 0.0,
+      "cached_values_identical": true
+    },
+    "mass_60.npz": {
+      "fresh_rates_identical": true,
+      "fresh_grid_identical": true,
+      "fresh_values_identical": true,
+      "fresh_max_relative_DeltaNeff": 0.0,
+      "cached_values_identical": true
+    },
+    "mass_70.npz": {
+      "fresh_rates_identical": true,
+      "fresh_grid_identical": true,
+      "fresh_values_identical": true,
+      "fresh_max_relative_DeltaNeff": 0.0,
+      "cached_values_identical": true
+    },
+    "mass_80.npz": {
+      "fresh_rates_identical": true,
+      "fresh_grid_identical": true,
+      "fresh_values_identical": true,
+      "fresh_max_relative_DeltaNeff": 0.0,
+      "cached_values_identical": true
+    },
+    "mass_90.npz": {
+      "fresh_rates_identical": true,
+      "fresh_grid_identical": true,
+      "fresh_values_identical": true,
+      "fresh_max_relative_DeltaNeff": 0.0,
+      "cached_values_identical": true
+    }
+  }
+}

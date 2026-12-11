@@ -1,0 +1,211 @@
+{
+  "vS_GeV": 100000000.0,
+  "theta_reference": 1e-07,
+  "x_start": 3,
+  "x_stop": 35,
+  "rows": [
+    {
+      "M_K_GeV": 30.0,
+      "sin_theta_tau_mix_1": 1.0498166190851471e-07,
+      "sin_theta_tau_late_1": 6.101684220443123e-07,
+      "tau_mix_reference": 0.9073463841344861,
+      "tau_late_reference": 0.026859662058272747
+    },
+    {
+      "M_K_GeV": 32.5,
+      "sin_theta_tau_mix_1": 9.736954479929414e-08,
+      "sin_theta_tau_late_1": 6.337868852336988e-07,
+      "tau_mix_reference": 1.0547601677454832,
+      "tau_late_reference": 0.024895078701591643
+    },
+    {
+      "M_K_GeV": 35.0,
+      "sin_theta_tau_mix_1": 8.904304388166823e-08,
+      "sin_theta_tau_late_1": 6.572813132482504e-07,
+      "tau_mix_reference": 1.2612465888504316,
+      "tau_late_reference": 0.023147144850942616
+    },
+    {
+      "M_K_GeV": 37.5,
+      "sin_theta_tau_mix_1": 8.414589200628626e-08,
+      "sin_theta_tau_late_1": 6.805136479269827e-07,
+      "tau_mix_reference": 1.4123234260408994,
+      "tau_late_reference": 0.02159366307975081
+    },
+    {
+      "M_K_GeV": 40.0,
+      "sin_theta_tau_mix_1": 7.950297643102734e-08,
+      "sin_theta_tau_late_1": 7.034029221604237e-07,
+      "tau_mix_reference": 1.58209742563495,
+      "tau_late_reference": 0.020211179708437704
+    },
+    {
+      "M_K_GeV": 42.5,
+      "sin_theta_tau_mix_1": 7.420610270139214e-08,
+      "sin_theta_tau_late_1": 7.259025004720549e-07,
+      "tau_mix_reference": 1.8160205298427234,
+      "tau_late_reference": 0.018977692929625593
+    },
+    {
+      "M_K_GeV": 45.0,
+      "sin_theta_tau_mix_1": 7.076852766701783e-08,
+      "sin_theta_tau_late_1": 7.479870100024837e-07,
+      "tau_mix_reference": 1.9967315468732683,
+      "tau_late_reference": 0.017873593996083438
+    },
+    {
+      "M_K_GeV": 47.5,
+      "sin_theta_tau_mix_1": 6.749470730099238e-08,
+      "sin_theta_tau_late_1": 7.696445503538236e-07,
+      "tau_mix_reference": 2.195131608576827,
+      "tau_late_reference": 0.01688183311713752
+    },
+    {
+      "M_K_GeV": 50.0,
+      "sin_theta_tau_mix_1": 6.383449124954698e-08,
+      "sin_theta_tau_late_1": 7.908718968947372e-07,
+      "tau_mix_reference": 2.4540827177638436,
+      "tau_late_reference": 0.015987763418707016
+    },
+    {
+      "M_K_GeV": 52.5,
+      "sin_theta_tau_mix_1": 6.125293996352953e-08,
+      "sin_theta_tau_late_1": 8.116714838403613e-07,
+      "tau_mix_reference": 2.6653001465449617,
+      "tau_late_reference": 0.015178869367342964
+    },
+    {
+      "M_K_GeV": 55.0,
+      "sin_theta_tau_mix_1": 5.8219857087563724e-08,
+      "sin_theta_tau_late_1": 8.320494487211881e-07,
+      "tau_mix_reference": 2.9502426014217162,
+      "tau_late_reference": 0.014444473804403824
+    },
+    {
+      "M_K_GeV": 57.5,
+      "sin_theta_tau_mix_1": 5.6118246404647384e-08,
+      "sin_theta_tau_late_1": 8.520143553154968e-07,
+      "tau_mix_reference": 3.175351570157618,
+      "tau_late_reference": 0.01377546208490299
+    },
+    {
+      "M_K_GeV": 60.0,
+      "sin_theta_tau_mix_1": 5.358500496688061e-08,
+      "sin_theta_tau_late_1": 8.7157633903901e-07,
+      "tau_mix_reference": 3.482679017607392,
+      "tau_late_reference": 0.013164038276195954
+    },
+    {
+      "M_K_GeV": 62.5,
+      "sin_theta_tau_mix_1": 5.1841453144090134e-08,
+      "sin_theta_tau_late_1": 8.907465281200933e-07,
+      "tau_mix_reference": 3.7208800244348255,
+      "tau_late_reference": 0.012603516186025888
+    },
+    {
+      "M_K_GeV": 65.0,
+      "sin_theta_tau_mix_1": 4.970283180719231e-08,
+      "sin_theta_tau_late_1": 9.095366451527972e-07,
+      "tau_mix_reference": 4.047974177924311,
+      "tau_late_reference": 0.012088143226980631
+    },
+    {
+      "M_K_GeV": 67.5,
+      "sin_theta_tau_mix_1": 4.77166225061771e-08,
+      "sin_theta_tau_late_1": 9.279587322634081e-07,
+      "tau_mix_reference": 4.391982576812023,
+      "tau_late_reference": 0.011612953155428514
+    },
+    {
+      "M_K_GeV": 70.0,
+      "sin_theta_tau_mix_1": 4.642144207871806e-08,
+      "sin_theta_tau_late_1": 9.460249516826389e-07,
+      "tau_mix_reference": 4.640478284417443,
+      "tau_late_reference": 0.01117364367287267
+    },
+    {
+      "M_K_GeV": 72.5,
+      "sin_theta_tau_mix_1": 4.4725600910191805e-08,
+      "sin_theta_tau_late_1": 9.637474537457143e-07,
+      "tau_mix_reference": 4.999051737929929,
+      "tau_late_reference": 0.010766474415610253
+    },
+    {
+      "M_K_GeV": 75.0,
+      "sin_theta_tau_mix_1": 4.315305937273646e-08,
+      "sin_theta_tau_late_1": 9.811382764810558e-07,
+      "tau_mix_reference": 5.370031316181492,
+      "tau_late_reference": 0.010388182297036006
+    },
+    {
+      "M_K_GeV": 77.5,
+      "sin_theta_tau_mix_1": 4.1697675040254294e-08,
+      "sin_theta_tau_late_1": 9.982092762642955e-07,
+      "tau_mix_reference": 5.751436365653191,
+      "tau_late_reference": 0.010035910905666212
+    },
+    {
+      "M_K_GeV": 80.0,
+      "sin_theta_tau_mix_1": 4.08395900104018e-08,
+      "sin_theta_tau_late_1": 1.0149720873002299e-06,
+      "tau_mix_reference": 5.995663532441558,
+      "tau_late_reference": 0.00970715137627704
+    },
+    {
+      "M_K_GeV": 82.5,
+      "sin_theta_tau_mix_1": 3.962099191586853e-08,
+      "sin_theta_tau_late_1": 1.0314380220859155e-06,
+      "tau_mix_reference": 6.370144912814385,
+      "tau_late_reference": 0.00939969422982443
+    },
+    {
+      "M_K_GeV": 85.0,
+      "sin_theta_tau_mix_1": 3.8443343973404243e-08,
+      "sin_theta_tau_late_1": 1.0476150712124097e-06,
+      "tau_mix_reference": 6.7664002676449435,
+      "tau_late_reference": 0.009111639417189218
+    },
+    {
+      "M_K_GeV": 87.5,
+      "sin_theta_tau_mix_1": 3.8074627547373164e-08,
+      "sin_theta_tau_late_1": 1.0634967390544903e-06,
+      "tau_mix_reference": 6.898087081944223,
+      "tau_late_reference": 0.008841535088913973
+    },
+    {
+      "M_K_GeV": 90.0,
+      "sin_theta_tau_mix_1": 3.741820548222505e-08,
+      "sin_theta_tau_late_1": 1.0790505893691414e-06,
+      "tau_mix_reference": 7.142234230296846,
+      "tau_late_reference": 0.008588481557963806
+    },
+    {
+      "M_K_GeV": 92.5,
+      "sin_theta_tau_mix_1": 3.657993584445691e-08,
+      "sin_theta_tau_late_1": 1.0942106614709913e-06,
+      "tau_mix_reference": 7.4733293333229005,
+      "tau_late_reference": 0.008352146741000481
+    },
+    {
+      "M_K_GeV": 95.0,
+      "sin_theta_tau_mix_1": 3.584671655604703e-08,
+      "sin_theta_tau_late_1": 1.108870191664434e-06,
+      "tau_mix_reference": 7.782179365502404,
+      "tau_late_reference": 0.008132771714516094
+    },
+    {
+      "M_K_GeV": 97.5,
+      "sin_theta_tau_mix_1": 3.466467616378781e-08,
+      "sin_theta_tau_late_1": 1.122875321345019e-06,
+      "tau_mix_reference": 8.32196155636388,
+      "tau_late_reference": 0.007931163922753129
+    },
+    {
+      "M_K_GeV": 100.0,
+      "sin_theta_tau_mix_1": 3.415247480290247e-08,
+      "sin_theta_tau_late_1": 1.1360198973048275e-06,
+      "tau_mix_reference": 8.573450422549138,
+      "tau_late_reference": 0.007748687097473242
+    }
+  ]
+}

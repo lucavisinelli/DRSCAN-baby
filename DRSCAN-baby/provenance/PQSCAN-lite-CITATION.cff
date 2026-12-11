@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the versioned Zenodo software DOI when using this software in scientific work, and cite the associated Bulliri–Visinelli paper when using its physical framework. Scholarly citations are requested separately from CC BY 4.0 license obligations."
+type: software
+license: CC-BY-4.0
+title: "PQSCAN-lite: Dynamical radial and Goldstone dark radiation transport"
+version: 0.35.5b4
+authors:
+  - family-names: Visinelli
+    given-names: Luca
+abstract: >-
+  Research beta for the cosmological kinetic evolution of a radial scalar
+  and Goldstone radiation in the minimal Higgs portal, with documented
+  thermal-background and collision-model approximations.
+keywords:
+  - dark radiation
+  - Higgs portal
+  - Goldstone boson
+  - cosmological Boltzmann transport

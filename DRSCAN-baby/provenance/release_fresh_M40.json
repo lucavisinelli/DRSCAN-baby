@@ -1,0 +1,8 @@
+{
+  "mass_40.npz": {
+    "all_values_exact": true,
+    "rates_exact": true,
+    "grid_exact": true,
+    "max_relative_DeltaNeff": 0.0
+  }
+}

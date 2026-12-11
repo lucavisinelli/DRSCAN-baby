@@ -1,0 +1,13 @@
+DRSCAN-baby — proposed release license notice
+
+The bundled thermal backend is adapted from PQSCAN-lite v0.35.5b4,
+Copyright (c) 2026 Luca Visinelli, licensed CC BY 4.0. See the unmodified
+parent notice in provenance/PQSCAN-lite-LICENSE.txt.
+
+The proposed license for the original reduced solver, documentation and
+release materials is Creative Commons Attribution 4.0 International
+(CC BY 4.0), subject to confirmation by their copyright holder(s) before
+public release. Separately licensed third-party material is not relicensed.
+
+License deed: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode.en

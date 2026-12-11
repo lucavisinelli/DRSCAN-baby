@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite DRSCAN-baby, its parent PQSCAN-lite software and the associated research article when using this reduced solver."
+title: "DRSCAN-baby: Reduced Boltzmann transport for radial and Goldstone dark radiation"
+type: software
+version: 0.1.0
+license: CC-BY-4.0
+authors:
+  - family-names: Visinelli
+    given-names: Luca
+  - family-names: Bulliri
+    given-names: Miriam
+abstract: >-
+  Standalone reduced number and energy moment calculation for the minimal
+  complex-singlet Higgs portal, with optical-depth diagnostics and a thermal
+  backend adapted from PQSCAN-lite v0.35.5b4.
+keywords:
+  - dark radiation
+  - Higgs portal
+  - Goldstone boson
+  - Boltzmann equations
+references:
+  - type: software
+    title: "PQSCAN-lite: Dynamical radial and Goldstone dark radiation transport"
+    authors:
+      - family-names: Visinelli
+        given-names: Luca
+    version: 0.35.5b4
+    doi: 10.5281/zenodo.23295296

@@ -1,0 +1,54 @@
+{
+  "mass_100.npz": {
+    "all_values_exact": true,
+    "rates_exact": true,
+    "grid_exact": true,
+    "max_relative_DeltaNeff": 0.0
+  },
+  "mass_30.npz": {
+    "all_values_exact": true,
+    "rates_exact": true,
+    "grid_exact": true,
+    "max_relative_DeltaNeff": 0.0
+  },
+  "mass_40.npz": {
+    "all_values_exact": true,
+    "rates_exact": true,
+    "grid_exact": true,
+    "max_relative_DeltaNeff": 0.0
+  },
+  "mass_50.npz": {
+    "all_values_exact": true,
+    "rates_exact": true,
+    "grid_exact": true,
+    "max_relative_DeltaNeff": 0.0
+  },
+  "mass_60.npz": {
+    "all_values_exact": true,
+    "rates_exact": true,
+    "grid_exact": true,
+    "max_relative_DeltaNeff": 0.0
+  },
+  "mass_70.npz": {
+    "all_values_exact": true,
+    "rates_exact": true,
+    "grid_exact": true,
+    "max_relative_DeltaNeff": 0.0
+  },
+  "mass_80.npz": {
+    "all_values_exact": true,
+    "rates_exact": true,
+    "grid_exact": true,
+    "max_relative_DeltaNeff": 0.0
+  },
+  "mass_90.npz": {
+    "all_values_exact": true,
+    "rates_exact": true,
+    "grid_exact": true,
+    "max_relative_DeltaNeff": 0.0
+  },
+  "boundaries": {
+    "sin_theta_tau_mix_1": 0.0,
+    "sin_theta_tau_late_1": 0.0
+  }
+}

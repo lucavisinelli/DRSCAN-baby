@@ -1,0 +1,28 @@
+PQSCAN-lite v0.35.5b4 — license notice
+
+Copyright (c) 2026 Luca Visinelli.
+
+Except for separately identified third-party materials and dependencies, the
+original PQSCAN-lite material in this release is made available under the
+Creative Commons Attribution 4.0 International Public License (CC BY 4.0).
+
+Official license deed: https://creativecommons.org/licenses/by/4.0/
+Binding legal code: https://creativecommons.org/licenses/by/4.0/legalcode.en
+SPDX identifier: CC-BY-4.0
+
+The legal terms are those published by Creative Commons at the URL above.
+Redistribution or adaptation of the licensed material requires attribution in
+accordance with those terms, including a creator identification, license and
+source reference, and indications of modifications when applicable. The
+licensed material is provided without warranty as stated in the legal code.
+
+Attribution: Luca Visinelli, PQSCAN-lite, version 0.35.5b4, and the versioned
+Zenodo record once its DOI is assigned.
+
+Scientific publications that use the software are REQUESTED to cite the
+versioned software DOI. Publications relying on the physical methods are also
+REQUESTED to cite the associated research article by Miriam Bulliri and Luca
+Visinelli. These requests do not impose any additional licensing condition.
+
+This notice does not relicense externally sourced data or third-party
+components whose applicable terms remain independent.

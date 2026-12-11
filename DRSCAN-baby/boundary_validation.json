@@ -1,0 +1,10 @@
+{
+  "n_masses": 29,
+  "max_relative_deviation_from_archived_contours": {
+    "sin_theta_tau_mix_1": 0.0,
+    "sin_theta_tau_late_1": 2.220446049250313e-16,
+    "tau_mix_reference": 0.0,
+    "tau_late_reference": 2.220446049250313e-16
+  },
+  "method": "fresh standalone thermal backend; all 29 masses; no reference input"
+}
